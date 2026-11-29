@@ -1,0 +1,49 @@
+{
+  "base": "9e4f28cfe50b1ea4f19531bd8dcb926d982aeacd",
+  "git_blobs": {
+    "tools/check.sh": "321fb7631c85086e832f78b9c58a6f35fd3ed45a",
+    "tools/lint.py": "0cab250eac14dcf8a55e3d019249673d8b0a91f7",
+    "tools/oma_audit.lean": "88d66374165cc645261df6e5549d4f2570cbef80",
+    "data/catalog.json": "dfdf3b5d704e110e83e6559721093cfcd7b338d3",
+    "data/extra2.json": "a33e4e9b343c96ce37932644722ab4da95956c77",
+    "data/extra3.json.gz": "7668ef6da2e272c866a4a99fba4a81da7de9c635",
+    "data/extra.json": "59b2553869490d189666e27e2829ef474745ade8",
+    "data/placeholders.json": "c7e3a90b0b2fa2534c58799709dbd2416c98ab3a"
+  },
+  "statement": "436a5c5bca8281a7f093cc89e7057f325f70a414547c9a8d7ee0e7019652dbbf",
+  "proof_sha256": "775d6eecb544bff6e21a10d9f57ad4be82c45a17aa8e30663f25bb5bc6333269",
+  "container": {
+    "Status": "exited",
+    "Running": false,
+    "Paused": false,
+    "Restarting": false,
+    "OOMKilled": false,
+    "Dead": false,
+    "Pid": 0,
+    "ExitCode": 0,
+    "Error": "",
+    "StartedAt": "2026-11-29T04:33:45.753380703Z",
+    "FinishedAt": "2026-11-29T04:33:50.994251223Z"
+  },
+  "verdict": {
+    "file": "proofs/oeis-a294475.lean",
+    "type": "proof",
+    "problem": "oeis-a294475",
+    "ok": true,
+    "kind": "open",
+    "polarity": "proof",
+    "theorem": "OMA.solution",
+    "imports": "OMAStatements.S_oeis_a294475",
+    "errors": [],
+    "target": "type_of% @OMA.S_oeis_a294475.main",
+    "decl": "OMA.S_oeis_a294475.main",
+    "verdict": "accepted",
+    "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+    "log": "'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "cgroup": "memory.max 6442450944\nmemory.swap.max 0\nmemory.peak 558538752\nmemory.events low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\ncpu.max 200000 100000\ncpuset.cpus.effective 15-16",
+  "fc": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "lean": "v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "accepted": true
+}
