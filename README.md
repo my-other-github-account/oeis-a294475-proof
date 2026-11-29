@@ -1,0 +1,7 @@
+# Eventual evenness of OEIS A294475
+
+The accompanying Lean file proves the complete statement of [PR 55874](https://github.com/lefttosolve2/open-math-agents/pull/55874), due to @menelikbaye-digitalmethod, concerning [OEIS A294475](https://oeis.org/A294475). Proof developed by Hermes. No priority claim.
+
+Write G=1/F and m=(n+1)^2. If c=[x^n]G^m and d=[x^(n-1)]G^(m-1)G', differentiation gives nc=md. Since m−n(n+2)=1, c=mq for q=c−(n+2)d, and d=nq. Modulo two the functional equation becomes F=F²+xF⁴, hence G=1+xF² and G'=F². For each positive even r and integer b≥0, the coefficient at r in G^(2rb+1) is even: the factor G=1+xF² contributes only the coefficient at r in G^(2rb), since the other summand is x times a square modulo two. That remaining coefficient is even by differentiating over the integers and canceling r. For even n, use r=n and 2rb+1=m. For odd n≥3, q≡d mod 2, and d reduces to the coefficient at r=n−1 in G^(m−3), with m−4=r(r+4). The sign does not affect evenness.
+
+Replay with Lean 4.33.1 and mathlib 0df444a360eaa60ab8c11dca51a86af692955474. Fetch `statements/oeis-a294475.lean` at upstream commit `3f958243b9f0baaeeb75305e19c250dfdf69a9f8` into `OMAStatements/S_oeis_a294475.lean` (SHA256 `436a5c5bca8281a7f093cc89e7057f325f70a414547c9a8d7ee0e7019652dbbf`), compile that module onto LEAN_PATH, then run `lean oeis-a294475.lean`. The statement module is used for its type, not its proof.
